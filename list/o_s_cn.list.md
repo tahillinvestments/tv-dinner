@@ -358,4 +358,4 @@
 | 352 | Fujian Children's Channel | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8> |
 | 353 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
 
-Updated at **Mon Dec 07 2026 01:30:21 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 07 2026 10:34:51 GMT+0000 (Coordinated Universal Time)**
