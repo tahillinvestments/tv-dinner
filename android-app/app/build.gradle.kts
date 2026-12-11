@@ -11,8 +11,8 @@ android {
         applicationId = "com.tvdinner"
         minSdk = 24
         targetSdk = 36
-        versionCode = 268
-        versionName = "2.6.8"
+        versionCode = 270
+        versionName = "2.7.0"
     }
 
     signingConfigs {

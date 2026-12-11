@@ -1,20 +1,59 @@
 {
   "currentVersion": {
-    "versionCode": 268,
-    "versionName": "2.6.8",
-    "title": "Live TV Paused/HUD Program Title Display",
-    "releaseNotes": "• Live TV Fullscreen HUD Program Title: Replaced the static 'LIVE BROADCAST' subtitle under the channel name (shown when Live TV is paused or controls are visible) with the currently airing EPG program title (including enriched sports matchups and public EPG backup titles) with smooth marquee scrolling for long titles, while continuing to display 'LIVE BROADCAST' whenever no program title is available",
-    "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.6.8/app-release.apk",
+    "versionCode": 270,
+    "versionName": "2.7.0",
+    "title": "Streamlined Touch Center Controls, Live TV Rewind/Forward & Screen-Off Background Audio",
+    "releaseNotes": "• Streamlined Touch Center Controls (Live TV, VOD, Music & Podcasts): Removed the redundant right-side up/down arrows in favor of the unified 5-button center tap HUD (|<, <<, Play/Pause, >>, >|), and added Live TV time-shift rewind/forward (<< / >>) controls directly into the center HUD\n• Screen-Off Mobile Audio Playback: Added PARTIAL_WAKE_LOCK to MediaPlaybackService, BackgroundAudioWebView window-visibility protection, and YouTube visibilityState shimming so both ExoPlayer (Live TV, Movies, Series) and YouTube (Music, Podcasts) continue playing audio seamlessly when the phone screen is turned off or locked\n• Includes all v2.6.9 enhancements: PiP & Background Play mode, independent Live TV Closed Captions setting, TV RAW category placement below PRIME, and remote-selectable Open Settings across all modules",
+    "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.7.0/app-release.apk",
     "mandatory": false,
-    "publishedAt": "2026-11-28T22:16:21.167Z"
+    "publishedAt": "2026-12-11T00:20:54.196Z"
   },
   "releases": [
+    {
+      "id": "rel-270",
+      "versionCode": 270,
+      "versionName": "2.7.0",
+      "title": "Streamlined Touch Center Controls, Live TV Rewind/Forward & Screen-Off Background Audio",
+      "status": "PUBLISHED",
+      "releaseNotes": "• Streamlined Touch Center Controls (Live TV, VOD, Music & Podcasts): Removed the redundant right-side up/down arrows in favor of the unified 5-button center tap HUD (|<, <<, Play/Pause, >>, >|), and added Live TV time-shift rewind/forward (<< / >>) controls directly into the center HUD\n• Screen-Off Mobile Audio Playback: Added PARTIAL_WAKE_LOCK to MediaPlaybackService, BackgroundAudioWebView window-visibility protection, and YouTube visibilityState shimming so both ExoPlayer (Live TV, Movies, Series) and YouTube (Music, Podcasts) continue playing audio seamlessly when the phone screen is turned off or locked\n• Includes all v2.6.9 enhancements: PiP & Background Play mode, independent Live TV Closed Captions setting, TV RAW category placement below PRIME, and remote-selectable Open Settings across all modules",
+      "stagedApk": "staging-apks/tv-dinner-v2.7.0-b270.apk",
+      "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.7.0/app-release.apk",
+      "mandatory": false,
+      "createdAt": "2026-12-01T04:38:47.355Z",
+      "publishedAt": "2026-12-11T00:20:54.196Z"
+    },
+    {
+      "id": "rel-270",
+      "versionCode": 270,
+      "versionName": "2.7.0",
+      "title": "Streamlined Touch Center Controls, Live TV Rewind/Forward & Screen-Off Background Audio",
+      "status": "ARCHIVED",
+      "releaseNotes": "• Streamlined Touch Center Controls (Live TV, VOD, Music & Podcasts): Removed the redundant right-side up/down arrows in favor of the unified 5-button center tap HUD (|<, <<, Play/Pause, >>, >|), and added Live TV time-shift rewind/forward (<< / >>) controls directly into the center HUD\n• Screen-Off Mobile Audio Playback: Added PARTIAL_WAKE_LOCK to MediaPlaybackService, BackgroundAudioWebView window-visibility protection, and YouTube visibilityState shimming so both ExoPlayer (Live TV, Movies, Series) and YouTube (Music, Podcasts) continue playing audio seamlessly when the phone screen is turned off or locked\n• Includes all v2.6.9 enhancements: PiP & Background Play mode, independent Live TV Closed Captions setting, TV RAW category placement below PRIME, and remote-selectable Open Settings across all modules",
+      "stagedApk": "staging-apks/tv-dinner-v2.7.0-b270.apk",
+      "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.7.0/app-release.apk",
+      "mandatory": false,
+      "createdAt": "2026-12-01T04:38:47.355Z",
+      "publishedAt": null
+    },
+    {
+      "id": "rel-269",
+      "versionCode": 269,
+      "versionName": "2.6.9",
+      "title": "Touch Next/Previous Controls, PiP & Background Play, Live TV CC Setting, TV RAW Priority & Remote Open Settings",
+      "status": "STAGED",
+      "releaseNotes": "• Touch Next/Previous Channel & Media Controls Restored: Moved fullscreen Live TV touch channel-surfing buttons inside NativePlayerView so they remain visible above the root player overlay in both portrait and landscape on phones/tablets, and added Previous/Next Channel & Media buttons directly to the tap-to-show center HUD in both NativePlayerView and YouTubePlayerView\n• Picture-in-Picture (PiP) & Background Play Mode: Added full Android PiP and foreground background playback support (with a dedicated MediaPlaybackService notification, Android 12+ auto-PiP, manual PiP header button, clean HUD-free PiP video rendering, and a Settings toggle under Playback & Subtitles)\n• Independent Live TV Closed Captions Setting: Added a standalone 'Live TV Closed Captions' toggle in Settings completely decoupled from Movies & Series subtitles\n• TV RAW Category Placement: Positioned 'TV RAW' (excluding 'TV City RAW') directly below 'PRIME' and above 'NA| PPV & LIVE EVENTS'\n• Remote-Navigable 'Open Settings': Wired D-pad focus into AccessRestrictedView across Live TV, Movies, Series, Music, and Podcasts so 'Open Settings' can be selected via TV remote from any module",
+      "stagedApk": "staging-apks/tv-dinner-v2.6.9-b269.apk",
+      "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.6.9/app-release.apk",
+      "mandatory": false,
+      "createdAt": "2026-12-01T03:04:49.699Z",
+      "publishedAt": null
+    },
     {
       "id": "rel-268",
       "versionCode": 268,
       "versionName": "2.6.8",
       "title": "Live TV Paused/HUD Program Title Display",
-      "status": "PUBLISHED",
+      "status": "ARCHIVED",
       "releaseNotes": "• Live TV Fullscreen HUD Program Title: Replaced the static 'LIVE BROADCAST' subtitle under the channel name (shown when Live TV is paused or controls are visible) with the currently airing EPG program title (including enriched sports matchups and public EPG backup titles) with smooth marquee scrolling for long titles, while continuing to display 'LIVE BROADCAST' whenever no program title is available",
       "stagedApk": "staging-apks/tv-dinner-v2.6.8-b268.apk",
       "apkUrl": "https://github.com/tahillinvestments/tv-dinner/releases/download/v2.6.8/app-release.apk",
