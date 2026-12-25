@@ -114,4 +114,4 @@
 | 108 | [VGA]云南都市 | stream1.freetv.fun | <https://stream1.freetv.fun/9098a32628619001ec13701caee22879821785818b15f5e275ee30afcab3c4fe.m3u8> |
 | 109 | [BD]黑龙江卫视 | stream1.freetv.fun | <https://stream1.freetv.fun/cfa2ed9d4f96d20f3dd2eb920e17de8ecd8482cfff2328d8cfdcaba050a03a4b.m3u8> |
 
-Updated at **Fri Dec 25 2026 17:57:51 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 25 2026 22:21:50 GMT+0000 (Coordinated Universal Time)**
